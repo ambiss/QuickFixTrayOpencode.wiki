@@ -1,4 +1,4 @@
 #Welcome to the QuickFixTrayOpencode wiki!
 
 ###display products
-> Produtos com desconto obtido [saiba mais clicando em mim](https://github.com/ambiss/QuickFixTrayOpencode/wiki/quickfix---products)
+> Exibindo o Desconto de Produtos em Percentual [saiba mais clicando em mim](https://github.com/ambiss/QuickFixTrayOpencode/wiki/quickfix---products)
