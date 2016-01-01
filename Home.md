@@ -5,6 +5,6 @@
 
 ### entendendo a estrutura do QuickFixTrayOpencode
 
-> folders
-> resources
-> files
+< and > folders
+< and > resources
+< and > files
