@@ -11,7 +11,7 @@
 ##### folders
      / headfix: esta pasta contém componente frontal para development 
       de uma barra flutuante situada no topo. 
-      Seus files são: head_fix.js and head-fix.scss
+      Seus files são: hfx.js and head-fix.scss
 
      
      / styles: esta pasta fornecerá estilo pre-formatados podendo estes serem
