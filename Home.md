@@ -9,5 +9,5 @@
 ### Acessando a estrutura formada por [folders, files e resources]
 
 ##### folders
-     - head-fix: esta pasta contém componente frontal para development 
+     / head-fix: esta pasta contém componente frontal para development 
      de uma barra flutuante situada no topo.
