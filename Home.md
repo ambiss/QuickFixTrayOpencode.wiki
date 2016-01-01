@@ -4,3 +4,7 @@
 > Exibindo o Desconto de Produtos em Percentual [saiba mais clicando em mim](https://github.com/ambiss/QuickFixTrayOpencode/wiki/quickfix---products)
 
 ### entendendo a estrutura do QuickFixTrayOpencode
+
+* folders
+* resources
+* files
