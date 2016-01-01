@@ -8,3 +8,6 @@
     folders
     files
     resources
+
+[folders]
+    head-fix
