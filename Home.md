@@ -24,3 +24,7 @@
      / gulpfile.js: este arquvio JS, tem uma alteração sutil na linha 41.
       Esta alteração permite a criação de pastas para melhor divisão do
       dieretório SASS da arquitetura do TrayOpenCode
+
+     / setby_percent.html: este file oferece recurso para exibir desconto em
+      formato percentual [%] de produtos em promoção no display de produtos da
+      loja. Exemplo: -20% de desconto. 
