@@ -15,5 +15,7 @@
 
      
      / styles: esta pasta fornecerá estilo pre-formatados podendo estes serem
-      vinculados [linkados] via tag <heado> do html, tais formatações, servem
-      para corrigir ou mesmo ter um recurso visual adequado para user usado na loja
+      vinculados [linkados] via tag <head> do html, ou vinculado a algum
+      arquivo [file] com extensão, sass ou styl as formatações contindas
+      nesta pasta , servem para corrigir ou mesmo ter um recurso visual
+      adequado para ser usado na loja em algum Tema do TrayOpenCode
