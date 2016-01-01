@@ -9,5 +9,5 @@
     files
     resources
 
-[folders]
-    head-fix
+#### folder
+     - head-fix: esta pasta contém componente frontal para development de uma barra flutuante situada no topo.
