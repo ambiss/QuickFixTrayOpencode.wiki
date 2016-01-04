@@ -38,9 +38,10 @@
 
 
 ##### resources
-    / base: este diretorio conterá arquivos que mantém as paginas web do TrayOpenCode
-     dentro de um padrão de projeto do FrontEnd, permitindo, ter reaproveitamento de
-     código, soluções, funções entre outros
+    / base: este diretorio conterá arquivos que mantém as paginas web 
+     do TrayOpenCode dentro de um padrão de projeto do FrontEnd, permitindo, 
+     ter reaproveitamento de código, soluções, funções entre outros
+
         base.scss => "constroe um padrão de formatação mais específico para 
                       controle do website"
         reset.scss => "formatação universal para ajustar, controlar e 
