@@ -43,9 +43,11 @@
      código, soluções, funções entre outros
         base.scss => "constroe um padrão de formatação mais específico para controle do website"
         reset.scss => "formatação universal para ajustar, controlar e aplicar regras gerais"
-        reuse.scss => "mixins e variables prontas para reuso na durante formatação da folha de estilo"
+        reuse.scss => "mixins e variables prontas para reuso na durante formatação 
+                       da folha de estilo"
 
     / forms: diretorio que oferecer recursos gerais para formulários do TrayOpenCode
         /register
           register.scss => "formatação de reuso para pagina de cadastro na loja"
-          register.js => "injeta elementos que permite usar placeholder e types semanticos [HTML5]"
+          register.js => "injeta elementos que permite usar placeholder e 
+                          types semânticos [HTML5]"
