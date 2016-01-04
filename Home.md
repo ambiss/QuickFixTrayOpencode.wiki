@@ -9,6 +9,13 @@
 ### Acessando a estrutura formada por [folders, files e resources]
 
 ##### folders
+     / buyfloat: esta pasta contém componente para aplicar uma caixa 
+      flutuante com botão comprar, tal caixa será exibida após o usuário
+      scrollar acessando o conteúdo abaixo do topo, sendo do raio de visão
+      do botão comprar na página de produto 
+      Seus files são: box_buy_float.js, bbf.html, product.html and b-b-float.scss
+
+
      / headfix: esta pasta contém componente frontal para development 
       de uma barra flutuante situada no topo. 
       Seus files são: hfx.js and headfix.scss
