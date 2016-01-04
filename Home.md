@@ -34,4 +34,18 @@
 
      / setby_percent.html: este file oferece recurso para exibir desconto em
       formato percentual [%] de produtos em promoção no display de produtos da
-      loja. Exemplo: -20% de desconto. 
+      loja. Exemplo: -20% de desconto.
+
+
+##### resources
+    / base: este diretorio conterá arquivos que mantém as paginas web do TrayOpenCode
+     dentro de um padrão de projeto do FrontEnd, permitindo, ter reaproveitamento de
+     código, soluções, funções entre outros
+        base.scss => "constroe um padrão de formatação mais específico para controle do website"
+        reset.scss => "formatação universal para ajustar, controlar e aplicar regras gerais"
+        reuse.scss => "mixins e variables prontas para reuso na durante formatação da folha de estilo"
+
+    / forms: diretorio que oferecer recursos gerais para formulários do TrayOpenCode
+        /register
+          register.scss => "formatação de reuso para pagina de cadastro na loja"
+          register.js => "injeta elementos que permite usar placeholder e types semanticos [HTML5]"
