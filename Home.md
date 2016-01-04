@@ -43,7 +43,8 @@
      código, soluções, funções entre outros
         base.scss => "constroe um padrão de formatação mais específico para 
                       controle do website"
-        reset.scss => "formatação universal para ajustar, controlar e aplicar regras gerais"
+        reset.scss => "formatação universal para ajustar, controlar e 
+                       aplicar regras gerais"
         reuse.scss => "mixins e variables prontas para reuso na durante formatação 
                        da folha de estilo"
 
