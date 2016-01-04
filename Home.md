@@ -46,10 +46,10 @@
                       controle do website"
         reset.scss => "formatação universal para ajustar, controlar e 
                        aplicar regras gerais"
-        reuse.scss => "mixins e variables prontas para reuso na durante formatação 
+        reuse.scss => "mixins e variables prontas para reuso durante formatação 
                        da folha de estilo"
 
-    / forms: diretorio que oferecer recursos gerais para formulários do TrayOpenCode
+    / forms: diretorio que oferecer recursos gerais para formulários da loja
         /register
           register.scss => "formatação de reuso para pagina de cadastro na loja"
           register.js => "injeta elementos que permite usar placeholder e 
