@@ -58,7 +58,7 @@
     / helpers: diretorio que oferece helpers e objetos para as paginas.
         /product => "diretorio que determina a utlização de helpers 
                      relacionandos a pagina de produto [pages/product.html]"
-           /snippet => Pasta que contem snippets para serem instanciados
+           /snippet => "Pasta que contem snippets para serem instanciados"
               bundle.html => "[arquivo] snippet de `COMPRE JUNTO`, requer instancia
                               na pagina de produto [pages/product.html]"
            /product.html => "arquivo que contém uma miscelânea de helpers"
