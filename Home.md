@@ -46,11 +46,19 @@
                       controle do website"
         reset.scss => "formatação universal para ajustar, controlar e 
                        aplicar regras gerais"
-        reuse.scss => "mixins e variables prontas para reuso durante formatação 
+        reuse.scss => "mixins e variables prontos para reuso durante formatação 
                        da folha de estilo"
 
-    / forms: diretorio que oferecer recursos gerais para formulários da loja
+    / forms: diretorio que oferece recursos gerais para formulários da loja
         /register
           register.scss => "formatação de reuso para pagina de cadastro na loja"
           register.js => "injeta elementos que permite usar placeholder e 
-                          types semânticos [HTML5]"
+                          types [dos inputs] semânticos [do HTML5]"
+   
+    / helpers: diretorio que oferece helpers e objetos para as paginas.
+        /product => "diretorio que determina a utlização de helpers 
+                     relacionandos a pagina de produto [pages/product.html]"
+           /snippet => Pasta que contem snippets para serem instanciados
+              bundle.html => "[arquivo] snippet de `COMPRE JUNTO`, requer instancia
+                              na pagina de produto [pages/product.html]"
+           /product.html => "arquivo que contém uma miscelânea de helpers"
