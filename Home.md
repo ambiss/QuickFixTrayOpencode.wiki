@@ -20,6 +20,12 @@
       de uma barra flutuante situada no topo. 
       Seus files são: hfx.js and headfix.scss
 
+
+     / headfix: esta pasta contém componente para desenvolver blocos flutuantes, 
+      usado geralmente para anúncios e/ou
+      cadastro de emails 
+      Seus files são: float_window.js, float_window.html, float-window.scss e float-window.css
+
      
      / styles: esta pasta fornecerá estilos pre-formatados podendo estes serem
       vinculados [linkados] via tag <head> do html, ou adequados a algum
